@@ -3,8 +3,8 @@ import grades
 
 # Student Identity Configuration
 # Replace with your actual surname and ID
-LAST_NAME = "Madrigal"
-STUDENT_ID = "TUPM-24-1234"
+LAST_NAME = "Paracuelles"
+STUDENT_ID = "TUPM-25-0197"
 
 # Student-specific calculations
 SEED_DIGIT = int(STUDENT_ID[-1])
